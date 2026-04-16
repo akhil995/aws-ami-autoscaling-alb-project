@@ -1,0 +1,15 @@
+## Key Concepts
+
+- AMI → Snapshot of EC2 instance
+- Launch Template → Blueprint for instances
+- ASG → Maintains desired number of instances
+- ALB → Distributes incoming traffic
+- Target Group → Routes traffic to instances
+- Scaling Policy → Controls scaling behavior
+
+## Common Mistakes
+
+- Wrong subnet placement (public vs private)
+- Missing IAM role for SSM
+- Incorrect security group rules
+- Health check failures
